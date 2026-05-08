@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+--Red: #B33A1E;
+--Cream: #F5F0E1;
+
+}
+
+
+
+body {
+    background: #0f0e0d;
+    font-family: 'Barlow', sans-serif;
+    font-size: 48px; 
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+
+}
+
+.row {
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    
+}
+
+
+
+
+
+/* !!!!! INTRO BOX !!!!! */
+
+.intro {
+    background: var(--Cream);
+    display: flex;
+    height: 280px;
+    position: relative;
+}
+
+.intro .left{
+    width: 50%;
+    padding: 24px;
+    position: relative;
+}
+
+.intro .heading {
+    position: absolute;
+    font-family: 'Barlow', sans-serif;
+    font-weight: 700;
+    line-height: .9;
+    top: 24px;
+    left: 24px;
+    font-size: 50px;
+    color: var(--Red);
+    z-index: 2;
+
+}
+.intro .right {
+    width: 50%;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.intro .right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+
+/* !!!!! SCROLLING ANIMATION !!!!! */
+
+
+
+
+/* !!!!!! PIECE 1 !!!!! */
+.piece1 {
+    background: var(--Red);
+    display: flex;
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+}
+
+.piece1 .left {
+    width: 30%;
+    padding: 24px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.piece1 .left .title {
+    font-family:'Barlow';
+    font-size: 20px;
+    color: var(--Cream);
+    font-weight: 400;
+
+}
+
+.piece1 .left .desc {
+    margin-top: 20px;
+    font-family: 'Barlow'; 
+    font-size: 15px;
+    color: var(--Cream);
+    font-weight: 100px;
+}
+
+.piece1 .right {
+    width: 70%;
+    height: 100%;
+    overflow-x: scroll;
+    overflow-y: hidden;
+}
+
+.piece1 .scroll-row {
+  display: flex;
+  height: 100%;
+  gap: 8px;
+  padding: 24px 24px;
+}
+
+.piece1 .scroll-row img {
+  height: 100%;
+  width: auto;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+/* !!!!! PIECE 2 !!!!! */
+
+.piece2 {
+    background: var(--Red);
+    display: flex;
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+}
+
+.piece2 .left {
+    width: 30%;
+    padding: 24px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.piece2 .left .title {
+    font-family:'Barlow';
+    font-size: 20px;
+    color: var(--Cream);
+    font-weight: 400;
+
+}
+
+.piece2 .left .desc {
+    margin-top: 20px;
+    font-family: 'Barlow'; 
+    font-size: 15px;
+    color: var(--Cream);
+    font-weight: 100px;
+}
+
+.piece2 .right {
+    width: 70%;
+    height: 100%;
+    overflow-x: scroll;
+    overflow-y: hidden;
+}
+
+.piece2 .scroll-row {
+  display: flex;
+  height: 100%;
+  gap: 8px;
+  padding: 24px 24px;
+}
+
+.piece2 .scroll-row img {
+  height: 100%;
+  width: auto;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+/* !!!!! PIECE 3 !!!!! */
+
+.piece3 {
+    background: var(--Red);
+    display: flex;
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+}
+
+.piece3 .left {
+    width: 30%;
+    padding: 24px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.piece3 .left .title {
+    font-family:'Barlow';
+    font-size: 20px;
+    color: var(--Cream);
+    font-weight: 400;
+
+}
+
+.piece3 .left .desc {
+    margin-top: 20px;
+    font-family: 'Barlow'; 
+    font-size: 15px;
+    color: var(--Cream);
+    font-weight: 100px;
+}
+
+.piece3 .right {
+    width: 70%;
+    height: 100%;
+    overflow-x: scroll;
+    overflow-y: hidden;
+}
+
+.piece3 .scroll-row {
+  display: flex;
+  height: 100%;
+  gap: 8px;
+  padding: 24px 24px;
+}
+
+.piece3 .scroll-row img {
+  height: 100%;
+  width: auto;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+
+
